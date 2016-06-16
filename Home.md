@@ -1,11 +1,11 @@
 #Welcome to the eversea wiki!
 
 ##Eversea Information
-- History
-- Races
-- Cities and Islands
+- [History](https://github.com/mattrwh/eversea/wiki/History)
+- [Races](https://github.com/mattrwh/eversea/wiki/Races)
+- [Cities and Islands]()
 
 ##Gameplay
-- Sessions
-- Player Characters
-- Non Player Characters
+- [Sessions](https://github.com/mattrwh/eversea/wiki/sessions)
+- [Player Characters](https://github.com/mattrwh/eversea/wiki/pcs)
+- [Non Player Characters](https://github.com/mattrwh/eversea/wiki/npcs)
