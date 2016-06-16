@@ -9,9 +9,9 @@
     - [Halflings](https://github.com/mattrwh/eversea/wiki/Halflings)
     - [Gnomes](https://github.com/mattrwh/eversea/wiki/Gnomes)
 - [Cities and Islands](https://github.com/mattrwh/eversea/wiki/Cities-And-Islands)
-
-##Gameplay
-- [Sessions](https://github.com/mattrwh/eversea/wiki/Sessions)
 - [Player Characters](https://github.com/mattrwh/eversea/wiki/Player-Characters)
 - [Non Player Characters](https://github.com/mattrwh/eversea/wiki/Non-Player-Characters)
+##Gameplay
 - [Job Board](https://github.com/mattrwh/eversea/wiki/Job-Board)
+- [Sessions](https://github.com/mattrwh/eversea/wiki/Sessions)
+    - [Session 1](https://github.com/mattrwh/eversea/wiki/Day-1)
