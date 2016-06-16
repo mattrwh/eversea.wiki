@@ -1,5 +1,8 @@
-#History
-- I'Luar
-- Ruuk
-- Indigo Isles
-- Kingdom of New Telia
+###Recent Events
+
+Recent History, Important Events
+About 100 years ago, the Kingsman’s Guild was formed as a means of organizing adventurers and privateers around a common bond, the exploration, protection, and archiving of the indigo isles in service of the king. Really, at the end of the day, it was a way to standardize and regulate adventuring, and prevent the rampant growth of pirates and mercenary bands.
+
+About 25 years ago, a very large landmass drifted within sight of the Indigo Isles, and in response expeditions were organized and undertaken by groups of brave kingsman. Nothing was known about this drifting massive island other than that all expeditions were never heard from again. That is until one group managed to uncover the mystery, and reveal to the New Telians the existance of a new people, the Ruuks, or known throughout the archipelego as dwarves, for their resemblance to the mythical creatures from fairy tales. Several skirmishes and trade agreements later, a large swath of land along the eastern coast has been claimed by King Elgard know as Elgardland. The main port town of this colony is called Kings Cove.
+
+Around this same time, this same group of adventures, now known for their bravery and exploits, discovered a huge floating Great Oak tree to the south of the indigo isles, which was inhabited by an entire civilization of fair skinned and lithe creatures called the I’Lluar, or known in the common tongue as ‘elves’. After some dicey first waves of diplomacy, things have since smoothed out, and some of the elves have even begun to venture out and live among the New Telians throughout the indigo isles. Very little is know about the elves, other than that they are also refugees from their home, exiled after losing a war to the Drow of their homeland, and that the tree is apparently kept afloat by some mysterious power known only to them. (also, sailors have sworn to have seen mermaids in waters near the Tree.
