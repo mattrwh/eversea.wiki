@@ -5,5 +5,5 @@ Was born on Ashtasha. Her mother is an elf. [Insert name here]. Her father is th
 ###Hortus of Hemwsworth
 50 years old, mom died at 16, grew up in the Rashii temple, and was kicked out of the church, Denevieve is his mother. Father unknown.
 
-Gruukli of the Ruuken
+###Gruukli of the Ruuken
 58 dwarven male, geologist by trade. Really into rocks. Fascinated by the islands that they are composed of, salinity of water. Gruukli was a builder during the Crimson War.
