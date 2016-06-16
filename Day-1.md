@@ -4,3 +4,11 @@ After a round of introductions [see here](https://github.com/mattrwh/eversea/wik
 
 The party left for the pear district immediately after and received details of the job from Sir Woblin, the father of the kidnapped daughter. Long story short, the party suspected Sir Woblin of malcontent after noticing his dodgy demeanor, and after stealthily swiping a note from Sir Woblin's desk, determined that a hefty ransom had been placed on Sir Woblins daughter, and that Sir Woblin was likey trying to save money on the whole thing by hiring kingsmen for cheap. The party charged on anyway.
 
+Given two options, travel by boat to the Northern Cayes or through the norther mountain pass at the base of the mountain, though the mining town of Wonington, the party chose to take the faster boat ride and commisioned a fisherman named Gruft to take them for a small price after some quick witted diplomacy and some skillful intimidate checks. On the way to the Norther Cayes of Salia, the party was attacked by a swarm of low level squid creatures. They emerged victorious... slimey, yet unharmed.
+
+After arriving at the cayes at a small fishing village at the base of the small islands, and at the northern most tip of Salia, the party convinced Gruft to take them further into the cayes to find the pirates likely responsible. They discovered that a crew known as the Red Loogs, captained by teh Red Nosed Looger, had come through town with a pretty looking lass, talking loudly of a ransom they planned to collect.
+
+Long story short, the party eventually found the pirates, stormed the ship (albeit brashly and with no well thought strategy), found Broomhilda, discovered that she was in on it from the start and wanted her fathers money, and then killed all the pirates on board. The party is now plus one Broomhilda, and one pirate ship (which appears to be packed full of "scarves", which is clearly black'a'ling, a well known and highly illegal drug.
+
+End of session one !!
+
