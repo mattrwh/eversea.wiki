@@ -10,3 +10,5 @@ Was supposedly kidnapped by pirates, though the party soon discovered that she l
 ###Red Nosed Looger (DEAD)
 Captain of the red loogs, fought with his men in a cove of a small island in the Northern Cayes of Salia.
 
+###Gruft
+Captain of small fishing boat, was convinced into taking party to the north of Salia and into the Cayes to find the pirates. Is waiting in Densing Bay to escort party back to Salsport.
