@@ -1,8 +1,11 @@
 ##Eversea Information
 - [History](https://github.com/mattrwh/eversea/wiki/History)
+    - [Creation Myth](https://github.com/mattrwh/eversea/wiki/Creation-Myth)
     - [Telia](https://github.com/mattrwh/eversea/wiki/Telia)
+    - [Ruuk](https://github.com/mattrwh/eversea/wiki/Telia)
+    - [I'Luar](https://github.com/mattrwh/eversea/wiki/ILuar)
 - [Races](https://github.com/mattrwh/eversea/wiki/Races)
-- [Cities and Islands]()
+- [Cities and Islands](https://github.com/mattrwh/eversea/wiki/Cities-And-Islands)
 
 ##Gameplay
 - [Sessions](https://github.com/mattrwh/eversea/wiki/Sessions)
